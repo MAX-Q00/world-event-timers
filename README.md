@@ -33,3 +33,7 @@ If no clock is available, the panel says so instead of guessing.
 ## Rules it follows
 It only shows information. It never clicks, moves or talks for you, and it
 uses only public, fixed schedules.
+
+## Copyright
+
+© 2026 QuSpace Studios LLC. All rights reserved. See [LICENSE](LICENSE).
